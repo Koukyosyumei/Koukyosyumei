@@ -74,27 +74,6 @@ I’m a Ph.D. student in Computer Science at Columbia University working on soft
 
 ---
 
-### 🐛 Selected Security Findings
-
-#### AI Agent / MCP servers
-
-- [CVE-2026-40608](https://github.com/DayuanJiang/next-ai-draw-io/security/advisories/GHSA-9q7h-wgfw-p378)
-- [CVE-2026-42078](https://github.com/icip-cas/PPTAgent/security/advisories/GHSA-hrcw-xc63-g29m)
-- [CVE-2026-42079](https://github.com/icip-cas/PPTAgent/security/advisories/GHSA-89g2-xw5c-v95p)
-- [CVE-2026-42080](https://github.com/icip-cas/PPTAgent/security/advisories/GHSA-pxhg-7xr2-w7xg)
-- https://github.com/Coding-Solo/godot-mcp/issues/95
-- https://github.com/bethington/ghidra-mcp/issues/107
-- https://github.com/bytebase/dbhub/issues/304
-
-#### Cryptography / Zero-Knowledge Proof
-
-- https://github.com/worm-privacy/proof-of-burn/issues/1
-- https://github.com/rarimo/passport-zk-circuits/pull/60
-- https://github.com/lita-xyz/valida-vm/issues/16
-- https://github.com/inference-labs-inc/subnet-2-circom/pull/2
-
----
-
 ### ✍️ Pinned Blog Posts
 
 - Formal Verification of Blockchain Consensus Algorithms in Lean 4 | [blog](https://medium.com/@Koukyosyumei/from-paper-to-proof-how-we-can-formally-verify-blockchain-protocols-with-lean4-part-1-a7b3d0fc563f) | [code](https://github.com/Koukyosyumei/PoL)
